@@ -15,4 +15,4 @@ I installed docker and configured searXNG to work through the nginx reverse prox
 ![Docker ps](docker#20ps.png)
 
 ###docker stats
-![Docker stats] (docker#20stats.png)
+![Docker stats](docker#20stats.png)
